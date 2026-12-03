@@ -1,8 +1,6 @@
 name: Fetch Market Rates & Update API
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
   workflow_dispatch:      # Manual trigger
 
 permissions:
