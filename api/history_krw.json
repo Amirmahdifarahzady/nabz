@@ -3,14 +3,14 @@
   "title": "۱۰۰ وون کره",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-04 20:56:34",
+  "updated_at": "2026-12-04 20:58:32",
   "total_records": 1230,
   "latest": {
-    "timestamp": 1796405194,
+    "timestamp": 1796405312,
     "date": "2026-12-04",
-    "price": 22880,
-    "price_toman": 22880,
-    "price_irr": 228800
+    "price": 22860,
+    "price_toman": 22860,
+    "price_irr": 228600
   },
   "history": [
     {
@@ -8617,11 +8617,11 @@
       "price_irr": 225800
     },
     {
-      "timestamp": 1796405194,
+      "timestamp": 1796405312,
       "date": "2026-12-04",
-      "price": 22880,
-      "price_toman": 22880,
-      "price_irr": 228800
+      "price": 22860,
+      "price_toman": 22860,
+      "price_irr": 228600
     }
   ]
 }
