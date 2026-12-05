@@ -3,10 +3,10 @@
   "title": "روپیه هند",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-05 15:38:38",
+  "updated_at": "2026-12-05 15:40:48",
   "total_records": 1231,
   "latest": {
-    "timestamp": 1796472518,
+    "timestamp": 1796472648,
     "date": "2026-12-05",
     "price": 3210,
     "price_toman": 3210,
@@ -8624,7 +8624,7 @@
       "price_irr": 32500
     },
     {
-      "timestamp": 1796472518,
+      "timestamp": 1796472648,
       "date": "2026-12-05",
       "price": 3210,
       "price_toman": 3210,
