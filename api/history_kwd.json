@@ -3,14 +3,14 @@
   "title": "دینار کویت",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-05 16:14:31",
+  "updated_at": "2026-12-05 16:16:34",
   "total_records": 1231,
   "latest": {
-    "timestamp": 1796474671,
+    "timestamp": 1796474794,
     "date": "2026-12-05",
-    "price": 951840,
-    "price_toman": 951840,
-    "price_irr": 9518400
+    "price": 952480,
+    "price_toman": 952480,
+    "price_irr": 9524800
   },
   "history": [
     {
@@ -8624,11 +8624,11 @@
       "price_irr": 9723600
     },
     {
-      "timestamp": 1796474671,
+      "timestamp": 1796474794,
       "date": "2026-12-05",
-      "price": 951840,
-      "price_toman": 951840,
-      "price_irr": 9518400
+      "price": 952480,
+      "price_toman": 952480,
+      "price_irr": 9524800
     }
   ]
 }
