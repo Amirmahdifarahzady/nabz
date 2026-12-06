@@ -3,10 +3,10 @@
   "title": "ریال قطر",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-06 06:52:31",
+  "updated_at": "2026-12-06 06:54:42",
   "total_records": 1232,
   "latest": {
-    "timestamp": 1796527351,
+    "timestamp": 1796527482,
     "date": "2026-12-06",
     "price": 81960,
     "price_toman": 81960,
@@ -8631,7 +8631,7 @@
       "price_irr": 819600
     },
     {
-      "timestamp": 1796527351,
+      "timestamp": 1796527482,
       "date": "2026-12-06",
       "price": 81960,
       "price_toman": 81960,
