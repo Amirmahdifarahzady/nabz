@@ -3,10 +3,10 @@
   "title": "سام قرقیزستان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-09 03:14:31",
+  "updated_at": "2026-12-09 03:16:30",
   "total_records": 1235,
   "latest": {
-    "timestamp": 1796773471,
+    "timestamp": 1796773590,
     "date": "2026-12-09",
     "price": 3355,
     "price_toman": 3355,
@@ -8652,7 +8652,7 @@
       "price_irr": 33550
     },
     {
-      "timestamp": 1796773471,
+      "timestamp": 1796773590,
       "date": "2026-12-09",
       "price": 3355,
       "price_toman": 3355,
