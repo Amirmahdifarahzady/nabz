@@ -3,10 +3,10 @@
   "title": "نیم سکه",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-08 22:28:26",
+  "updated_at": "2026-12-08 22:30:56",
   "total_records": 1227,
   "latest": {
-    "timestamp": 1796756306,
+    "timestamp": 1796756456,
     "date": "2026-12-08",
     "price": 137500000,
     "price_toman": 137500000,
@@ -10924,7 +10924,7 @@
       "price_irr": 1385000000
     },
     {
-      "timestamp": 1796756306,
+      "timestamp": 1796756456,
       "date": "2026-12-08",
       "price": 137500000,
       "price_toman": 137500000,
