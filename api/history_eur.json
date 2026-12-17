@@ -3,10 +3,10 @@
   "title": "یورو اروپا",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-17 10:50:37",
+  "updated_at": "2026-12-17 10:52:29",
   "total_records": 1243,
   "latest": {
-    "timestamp": 1797492037,
+    "timestamp": 1797492149,
     "date": "2026-12-17",
     "price": 307800,
     "price_toman": 307800,
@@ -8708,7 +8708,7 @@
       "price_irr": 3076000
     },
     {
-      "timestamp": 1797492037,
+      "timestamp": 1797492149,
       "date": "2026-12-17",
       "price": 307800,
       "price_toman": 307800,
