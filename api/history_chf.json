@@ -3,14 +3,14 @@
   "title": "فرانک سوئیس",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-18 04:24:33",
+  "updated_at": "2026-12-18 04:26:43",
   "total_records": 1244,
   "latest": {
-    "timestamp": 1797555273,
+    "timestamp": 1797555403,
     "date": "2026-12-18",
-    "price": 333100,
-    "price_toman": 333100,
-    "price_irr": 3331000
+    "price": 333200,
+    "price_toman": 333200,
+    "price_irr": 3332000
   },
   "history": [
     {
@@ -8715,11 +8715,11 @@
       "price_irr": 3332000
     },
     {
-      "timestamp": 1797555273,
+      "timestamp": 1797555403,
       "date": "2026-12-18",
-      "price": 333100,
-      "price_toman": 333100,
-      "price_irr": 3331000
+      "price": 333200,
+      "price_toman": 333200,
+      "price_irr": 3332000
     }
   ]
 }
