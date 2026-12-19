@@ -3,14 +3,14 @@
   "title": "طلای ۱۸ عیار",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-19 22:04:42",
+  "updated_at": "2026-12-19 22:06:32",
   "total_records": 1238,
   "latest": {
-    "timestamp": 1797705282,
+    "timestamp": 1797705392,
     "date": "2026-12-19",
-    "price": 25081950,
-    "price_toman": 25081950,
-    "price_irr": 250819500
+    "price": 25098110,
+    "price_toman": 25098110,
+    "price_irr": 250981100
   },
   "history": [
     {
@@ -11001,11 +11001,11 @@
       "price_irr": 251742900
     },
     {
-      "timestamp": 1797705282,
+      "timestamp": 1797705392,
       "date": "2026-12-19",
-      "price": 25081950,
-      "price_toman": 25081950,
-      "price_irr": 250819500
+      "price": 25098110,
+      "price_toman": 25098110,
+      "price_irr": 250981100
     }
   ]
 }
