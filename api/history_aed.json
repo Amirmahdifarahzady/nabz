@@ -3,10 +3,10 @@
   "title": "درهم امارات",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-19 12:02:38",
+  "updated_at": "2026-12-19 12:04:31",
   "total_records": 1245,
   "latest": {
-    "timestamp": 1797669158,
+    "timestamp": 1797669271,
     "date": "2026-12-19",
     "price": 79670,
     "price_toman": 79670,
@@ -8722,7 +8722,7 @@
       "price_irr": 793700
     },
     {
-      "timestamp": 1797669158,
+      "timestamp": 1797669271,
       "date": "2026-12-19",
       "price": 79670,
       "price_toman": 79670,
