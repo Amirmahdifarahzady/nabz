@@ -3,10 +3,10 @@
   "title": "دلار هنگ کنگ",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-20 18:56:33",
+  "updated_at": "2026-12-20 18:58:35",
   "total_records": 1246,
   "latest": {
-    "timestamp": 1797780393,
+    "timestamp": 1797780515,
     "date": "2026-12-20",
     "price": 37300,
     "price_toman": 37300,
@@ -8729,7 +8729,7 @@
       "price_irr": 370000
     },
     {
-      "timestamp": 1797780393,
+      "timestamp": 1797780515,
       "date": "2026-12-20",
       "price": 37300,
       "price_toman": 37300,
