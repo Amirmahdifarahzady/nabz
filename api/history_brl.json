@@ -3,14 +3,14 @@
   "title": "رئال برزیل",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-22 21:44:34",
+  "updated_at": "2026-12-22 21:46:40",
   "total_records": 1248,
   "latest": {
-    "timestamp": 1797963274,
+    "timestamp": 1797963400,
     "date": "2026-12-22",
-    "price": 51280,
-    "price_toman": 51280,
-    "price_irr": 512800
+    "price": 51360,
+    "price_toman": 51360,
+    "price_irr": 513600
   },
   "history": [
     {
@@ -8743,11 +8743,11 @@
       "price_irr": 513600
     },
     {
-      "timestamp": 1797963274,
+      "timestamp": 1797963400,
       "date": "2026-12-22",
-      "price": 51280,
-      "price_toman": 51280,
-      "price_irr": 512800
+      "price": 51360,
+      "price_toman": 51360,
+      "price_irr": 513600
     }
   ]
 }
