@@ -3,10 +3,10 @@
   "title": "روبل روسیه",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-24 00:18:32",
+  "updated_at": "2026-12-24 00:20:45",
   "total_records": 1250,
   "latest": {
-    "timestamp": 1798058912,
+    "timestamp": 1798059045,
     "date": "2026-12-24",
     "price": 3480,
     "price_toman": 3480,
@@ -8757,7 +8757,7 @@
       "price_irr": 34800
     },
     {
-      "timestamp": 1798058912,
+      "timestamp": 1798059045,
       "date": "2026-12-24",
       "price": 3480,
       "price_toman": 3480,
