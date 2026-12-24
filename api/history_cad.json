@@ -3,10 +3,10 @@
   "title": "دلار کانادا",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-24 12:52:36",
+  "updated_at": "2026-12-24 12:54:33",
   "total_records": 1250,
   "latest": {
-    "timestamp": 1798104156,
+    "timestamp": 1798104273,
     "date": "2026-12-24",
     "price": 202600,
     "price_toman": 202600,
@@ -8757,7 +8757,7 @@
       "price_irr": 2008000
     },
     {
-      "timestamp": 1798104156,
+      "timestamp": 1798104273,
       "date": "2026-12-24",
       "price": 202600,
       "price_toman": 202600,
