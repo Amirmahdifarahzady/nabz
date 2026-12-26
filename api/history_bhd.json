@@ -3,10 +3,10 @@
   "title": "دینار بحرین",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-26 17:34:35",
+  "updated_at": "2026-12-26 17:36:35",
   "total_records": 1252,
   "latest": {
-    "timestamp": 1798293875,
+    "timestamp": 1798293995,
     "date": "2026-12-26",
     "price": 764720,
     "price_toman": 764720,
@@ -8771,7 +8771,7 @@
       "price_irr": 7697600
     },
     {
-      "timestamp": 1798293875,
+      "timestamp": 1798293995,
       "date": "2026-12-26",
       "price": 764720,
       "price_toman": 764720,
