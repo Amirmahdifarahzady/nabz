@@ -3,10 +3,10 @@
   "title": "منات آذربایجان",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-28 11:46:38",
+  "updated_at": "2026-12-28 11:48:50",
   "total_records": 1254,
   "latest": {
-    "timestamp": 1798445798,
+    "timestamp": 1798445930,
     "date": "2026-12-28",
     "price": 169200,
     "price_toman": 169200,
@@ -8785,7 +8785,7 @@
       "price_irr": 1686000
     },
     {
-      "timestamp": 1798445798,
+      "timestamp": 1798445930,
       "date": "2026-12-28",
       "price": 169200,
       "price_toman": 169200,
